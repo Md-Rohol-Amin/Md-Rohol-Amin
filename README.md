@@ -8,7 +8,7 @@
 - 😄 Pronouns: He/Him
 - ⚡ Fun fact: I Love Code
 ## 🤷‍♂️ About Me:
-Hi, I'm Rohol Amin, a passionate .NET Full Stack Developer with 9+ years of software development experience, specializing in C#, ASP.NET Core, .NET, Entity Framework Core, SQL Server, Angular, Blazor, REST APIs, Clean Architecture, CQRS, and Microservices. I enjoy designing scalable, maintainable, and high-performance applications, solving complex technical challenges, and continuously learning modern technologies. C# Corner MVP and an enthusiastic advocate of clean code and software architecture.
+Hi, I'm Rohol Amin, a passionate .NET Full Stack Developer with 5+ years of software development experience, specializing in C#, ASP.NET Core, .NET, Entity Framework Core, SQL Server, Angular, Blazor, REST APIs, Clean Architecture, CQRS, and Microservices. I enjoy designing scalable, maintainable, and high-performance applications, solving complex technical challenges, and continuously learning modern technologies. C# Corner MVP and an enthusiastic advocate of clean code and software architecture.
 
 
 ## 🌐 Socials:
